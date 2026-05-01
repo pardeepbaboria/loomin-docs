@@ -1,0 +1,45 @@
+.sidebar {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  margin: 1rem 1rem 1rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.sidebar-tabs {
+  display: flex;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.sidebar-tabs button {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border-bottom: 3px solid transparent;
+}
+
+.sidebar-tabs button:hover {
+  background-color: #e9ecef;
+}
+
+.sidebar-tabs button.active {
+  background-color: white;
+  border-bottom-color: #007bff;
+  color: #007bff;
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
